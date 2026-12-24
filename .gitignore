@@ -1,0 +1,12 @@
+**/build/
+*.hprof
+*.iml
+*.log
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+.vscode/
+desktopApp/bin/
+dist/
+local.properties
